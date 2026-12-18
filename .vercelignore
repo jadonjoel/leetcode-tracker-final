@@ -1,0 +1,7 @@
+backups
+sites
+*.log
+*.test.js
+*.cmd
+*.ps1
+VERCEL.md
